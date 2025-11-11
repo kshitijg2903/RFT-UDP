@@ -469,8 +469,7 @@ This project is developed for educational purposes as part of the Computer Netwo
 
 ## 🔗 Links
 
-- **Project Webpage**: [https://yourusername.github.io/rft-udp](https://yourusername.github.io/rft-udp)
-- **Demo Video**: [YouTube Link]
+- **Project Webpage**: (https://github.com/kshitijg2903/RFT-UDP.git)
 - **Source Code**: [GitHub Repository]
 
 ---
