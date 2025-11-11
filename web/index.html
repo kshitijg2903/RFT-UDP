@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reliable File Transfer over UDP (RFT-UDP)</title>
+    <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+      background: #f9fafb;
+      color: #222;
+      line-height: 1.6;
+      margin: 0;
+    }
+        /* ---------- Header ---------- */
+    header {
+    background: linear-gradient(135deg, #0056d6, #0d6efd);
+    color: white;
+    text-align: center;
+    padding: 4rem 1rem;        /* increased from 2.5rem */
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    header h1 {
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;         /* increased from 2rem */
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    }
+
+    header p {
+    font-size: 1.2rem;         /* slightly larger subtitle */
+    font-weight: 400;
+    opacity: 0.9;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #e6e8ed;
+    }
+    h2 {
+      color: #4f617e;
+    }
+    a {
+      color: #0d6efd;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .video {
+      text-align: center;
+      margin: 1.5rem 0;
+    }
+    iframe {
+      width: 100%;
+      max-width: 700px;
+      height: 400px;
+      border-radius: 8px;
+      border: none;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Reliable File Transfer over UDP (RFT-UDP)</h1>
+    <p>IIIT-Delhi | Computer Networks Project</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Overview</h2>
+      <p>
+        RFT-UDP implements a custom, TCP-like reliable transport protocol on top of UDP.  
+        It provides reliability through Selective Repeat ARQ, congestion control, SACK-based retransmissions, and adaptive RTT estimation.
+      </p>
+    </section>
+
+    <section>
+      <h2>System Features</h2>
+      <ul>
+        <li>Reliable, in-order delivery over UDP</li>
+        <li>Selective retransmission using SACK</li>
+        <li>RTT/RTO-based adaptive timeout control</li>
+        <li>Congestion window and flow regulation</li>
+        <li>Loss simulation via Python netem proxy</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Architecture</h2>
+      <p>
+        The system follows a modular sender–receiver design:
+      </p>
+      <ul>
+        <li><b>Client:</b> Segments files, sends data, handles retransmission and congestion logic</li>
+        <li><b>Server:</b> Buffers out-of-order data and reconstructs files</li>
+        <li><b>Common:</b> Shared utilities and packet serialization</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Demo Video</h2>
+      <div class="video">
+        <!-- Replace with your actual YouTube or Drive link -->
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Demo Video"></iframe>
+      </div>
+      <p>
+        The demo showcases successful file transfers under simulated packet loss (10%) and delay (50 ms) using <code>netem_proxy.py</code>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Documentation</h2>
+      <ul>
+        <li><a href="../docs/README.md" target="_blank">📘 Project README</a></li>
+        <li><a href="../docs/design.md" target="_blank">🧩 System Design</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Team & Credits</h2>
+      <p>
+        <b>Kshitij Gupta</b> — B.Tech CSE (2022-2026)  
+        <br>Guided by: Faculty, IIIT-Delhi  
+        <br><i>“Building reliability on top of an unreliable medium.”</i>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 IIIT-Delhi — Reliable File Transfer Project
+  </footer>
+</body>
+</html>
